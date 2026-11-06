@@ -26,7 +26,9 @@ export default function () {
         'illustrations',
         'ol',
         'ol-web',
-        'ol-bg-light'
+        'ol-bg-light',
+        'icons-light',
+        'icons-dark'
       ]
     },
     {
@@ -69,7 +71,7 @@ export default function () {
       group: 'blue',
       hex: '#16548A',
       label: 'Blue shade 25%',
-      uses: ['app', 'chart', 'map', 'social', 'web']
+      uses: ['app', 'chart', 'map', 'social', 'web', 'icons-light']
     },
     {
       group: 'blue',
@@ -83,13 +85,20 @@ export default function () {
       group: 'blue',
       hex: '#11E0F1',
       label: 'Accent blue',
-      uses: ['app', 'map', 'social', 'illustrations']
+      uses: [
+        'app',
+        'map',
+        'social',
+        'illustrations',
+        'icons-light',
+        'icons-dark'
+      ]
     },
     {
       group: 'blue',
       hex: '#37A3FF',
       label: 'Dark mode primary blue',
-      uses: ['app']
+      uses: ['app', 'icons-dark']
     },
     {
       group: 'blue',
