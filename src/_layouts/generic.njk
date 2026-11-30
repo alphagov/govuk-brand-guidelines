@@ -69,14 +69,6 @@
         <h1 class="govuk-heading-xl">{{title}}</h1>
       {% endif %}
 
-      {% from "govuk/components/tag/macro.njk" import govukTag %}
-      {%- if draft %}
-        {{ govukTag({
-      text: "Draft",
-      classes: "govuk-tag--grey govuk-!-margin-bottom-4"
-    }) }}
-      {%- endif %}
-
       {{ content | safe }}
 
     {% endblock %}
