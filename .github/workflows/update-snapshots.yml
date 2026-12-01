@@ -2,6 +2,9 @@ name: Update visual snapshots
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - add-playwright-for-vrts
 
 permissions:
   contents: write
