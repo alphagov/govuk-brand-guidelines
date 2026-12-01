@@ -15,11 +15,11 @@ It provides guidance on using:
 
 - logos
 - symbols
-- colour
 - service headers
 
-Using the GOV.UK One Login brand consistently will strengthen trust, improve recognition
-and ensure users can move confidently between government services.
+For guidance on the One Login colour palette and how to use it across web, app and social, see [Colour: One Login](/colour/one-login).
+
+Using the GOV.UK One Login brand consistently will strengthen trust, improve recognition and ensure users can move confidently between government services.
 
 ## Need help?
 
