@@ -15,7 +15,7 @@ The GOV.UK One Login logo system is comprised of three elements; the symbol, cro
 
 ### Symbol
 
-The symbol is our shorthand identifier and should be used as the lead asset in places such as on interactive components within the GOV.UK web header
+The symbol is our shorthand identifier and should be used as the lead asset in places such as on interactive components within the GOV.UK web header.
 
 {% endgridCell %}
 
@@ -87,7 +87,7 @@ Reducing the symbol too much can lead to loss of detail, making it difficult to 
 
 ### Clear space around symbol
 
-Maintaining clear space around the symbol is essential to ensure its visibility, impact, and legibility. By respecting clear space guidelines, we preserve the symbols integrity and ensure it remains a strong and recognisable brand asset.
+Maintaining clear space around the symbol is essential to ensure its visibility, impact, and legibility. By respecting clear space guidelines, we preserve the symbol's integrity and ensure it remains a strong and recognisable brand asset.
 
 The clear space area is defined by the half an ‘O’ or half circle size, as depicted in the diagram to the right.
 
@@ -133,21 +133,16 @@ For use across channels, where the crown can be used as a supporting element.
 
 ## Brand hierarchy text lock-up
 
-The brand hierarchy text lock-up is a fixed layout that combines GOV.UK brand elements – the crown or wordmark – with text. In most cases, the text names an ingredient brand, as show here (i.e. GOV.UK One Login) channel or service. These lock-ups help show the relationship between GOV.UK and the service, channel or department they support.
+The brand hierarchy text lock-up is a fixed layout that combines GOV.UK brand elements – the crown or wordmark – with text. In most cases, the text names an ingredient brand, channel or service, as shown here (for example, GOV.UK One Login). These lock-ups help show the relationship between GOV.UK and the service, channel or department they support.
 
-**We have five versions:**
+**We have four versions:**
 
 1. Horizontal
 2. Horizontal with crown
 3. Stacked (web)
 4. Stacked with crown
-5. Stacked (apps)
 
 ![Examples of the various brand hierarchy lockups.](./lockup-hierarchy.svg)
-
-{% callout %}
-For number 5 (stacked apps) scroll down to view the lock up on the mobile screen
-{% endcallout %}
 
 ## Spacing for the wordmark and text lock-up
 
@@ -183,19 +178,11 @@ Mobile header
 
 A lock-up system where we can position the crown in close proximity to the GOV.UK One Login wordmark to offer greater flexibility when designing for a range of channels.
 
-### Lock up system
+### Lock-up system
 
 {% imageWithBG %}
 ![Lock-up system showing the GOV.UK One Login wordmark centred within a layout area, with the GOV.UK crown positioned below it. The arrangement demonstrates how the crown can be placed in close proximity to the wordmark to provide greater flexibility across different channels and formats.](./lockup-system1.svg)
 {% endimageWithBG %}
-
-{% imageWithBG { color: 'black', variant: 'tint-95' } %}
-![Mobile loading screen showing the GOV.UK One Login wordmark centred within a layout area, with the GOV.UK crown positioned below it. A loading indicator and the text ‘Loading’ appear beneath the lock-up. The example demonstrates how the crown can be placed in close proximity to the wordmark to provide greater flexibility across different channels and screen sizes.](./lockup-system2.svg)
-{% endimageWithBG %}
-
-{% callout %}
-Example: mobile splash screen. Indicative examples for illustrative purposes only.
-{% endcallout %}
 
 ## Clear space around wordmark
 
@@ -217,77 +204,77 @@ To maintain consistency across channels the logo elements should never be change
 
 {% grid { columns: { tablet: 2 } } %}
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not use the One Login identity in isolation. It must always appear as alongside the GOV.UK master brand and be clearly presented as a supporting element. The name One Login must also never be written as one word, i.e., OneLogin.
+Do not use the One Login identity in isolation. It must always appear alongside the GOV.UK master brand and be clearly presented as a supporting element. The name One Login must also never be written as one word, i.e., OneLogin.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![Example of incorrect use of the GOV.UK One Login wordmark. The ‘One Login’ text is shown on its own without the GOV.UK wordmark with a red ‘X’ in the top right corner.](./incorrect-isolated.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not alter colour balance within the symbol
+Do not alter colour balance within the symbol.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The symbol in yellow and black against a light blue background with a red ‘X’ in the top right corner.](./incorrect-symbol-colour.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not distort, stretch or skew the symbol
+Do not distort, stretch or skew the symbol.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The ‘O’ and ‘L’ elements have been separated and stretched and are no longer combined to form the recognisable head-and-shoulders shape with a red ‘X’ in the top right corner.](./incorrect-symbol-distort.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not apply drop shadows or effects to the symbol
+Do not apply drop shadows or effects to the symbol.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The ‘O’ and ‘L’ elements are a blue and orange gradient colour with a red ‘X’ in the top right corner.](./incorrect-symbol-effects.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not use the symbol on overly busy or low-contrast backgrounds
+Do not use the symbol on overly busy or low-contrast backgrounds.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The symbol is placed over a busy, patterned background, reducing its clarity and legibility with a red ‘X’ in the top right corner.](./incorrect-symbol-bg.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not flip, mirror, or rotate the symbol
+Do not flip, mirror, or rotate the symbol.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The proportions and alignment of the ‘O’ and ‘L’ elements have been rotated, changing the appearance of the head-and-shoulders shape.](./incorrect-symbol-flip.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not alter colour balance within the wordmark
+Do not alter colour balance within the wordmark.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The wordmark is on an a lilac background that do not follow the approved GOV.UK One Login colour palette with a red ‘X’ in the corner.](./incorrect-wordmark-colour.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not distort, stretch or skew the wordmark
+Do not distort, stretch or skew the wordmark.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The wordmark has been stretched with a red ‘X’ in the top right corner.](./incorrect-wordmark-distort.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not apply drop shadows or effects to the wordmark
+Do not apply drop shadows or effects to the wordmark.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The wordmark is shown using a gradient of blue, purple and pink colours instead of the approved GOV.UK One Login colour palette with a red ‘X’ in the top right corner.](./incorrect-wordmark-effects.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not use the wordmark on overly busy or low-contrast backgrounds
+Do not use the wordmark on overly busy or low-contrast backgrounds.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The wordmark is placed over a busy, patterned background, reducing its clarity and legibility with a red ‘X’ in the top right corner.](./incorrect-wordmark-bg.svg)
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
-Do not flip, mirror, or rotate the wordmark
+Do not flip, mirror, or rotate the wordmark.
 {% endgridCell %}
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 ![The wordmark has been rotated, changing the appearance with a red ‘X’ in the top right corner.](./incorrect-wordmark-flip.svg)
