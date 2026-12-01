@@ -20,3 +20,7 @@ It provides guidance on using:
 
 Using the GOV.UK One Login brand consistently will strengthen trust, improve recognition
 and ensure users can move confidently between government services.
+
+## Need help?
+
+If you’ve got a question about the GOV.UK One Login guidelines and how to apply them, contact the team on [DI-CustomerEngagement@digital.cabinet-office.gov.uk](mailto:DI-CustomerEngagement@digital.cabinet-office.gov.uk)
