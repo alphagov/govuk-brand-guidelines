@@ -17,7 +17,7 @@ export function setupMedia(eleventyConfig) {
 
     // Output image widths
     // These represent full-width, two-thirds and one-third grid widths respectively
-    widths: [960, 630, 300],
+    widths: [1920, 1260, 960, 630, 300],
 
     // Attributes on the output HTML
     htmlOptions: {
