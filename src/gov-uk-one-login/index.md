@@ -17,7 +17,7 @@ It provides guidance on using:
 - symbols
 - service headers
 
-For guidance on the One Login colour palette and how to use it across web, app, print and social, see [Colour: One Login](/colour/one-login).
+For guidance on the GOV.UK One Login colour palette and how to use it across web, app, print and social, see [Colour: GOV.UK One Login](/colour/one-login).
 
 Using the GOV.UK One Login brand consistently will strengthen trust, improve recognition and ensure users can move confidently between government services.
 
