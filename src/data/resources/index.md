@@ -28,7 +28,6 @@ title: Data resources
 
 ### Additional dashboard design resources
 
-- [10 rules for better dashboard design](https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c)
 - [Scrollytelling for complex insights and narratives](https://digitalblog.ons.gov.uk/2021/06/02/how-we-build-scrollytelling-articles/)
 
 ## Geographical names

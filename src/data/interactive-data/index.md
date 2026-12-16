@@ -94,7 +94,3 @@ Resources from Analysis Function:
 - [Data visualisation: dashboard software](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-dashboard-software/)
 - [Data visualisation: building and managing dashboards](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-building-and-managing-dashboards/)
 - [Data visualisation: testing dashboards for design and accessibility](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-testing-dashboards-for-design-and-accessibility/)
-
-For more information on dashboard design, read:
-
-- [10 rules for better dashboard design](https://uxplanet.org/10-rules-for-better-dashboard-design-ef68189d734c)
