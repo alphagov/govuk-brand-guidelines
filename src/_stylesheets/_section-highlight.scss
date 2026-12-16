@@ -21,7 +21,8 @@
 }
 
 .app-section-highlight--light-blue,
-.app-section-highlight--light-grey {
+.app-section-highlight--light-grey,
+.app-section-highlight--dark-mode-primary-blue {
   color: govuk-colour('black');
 }
 
@@ -31,6 +32,23 @@
 
 .app-section-highlight--light-grey {
   background-color: govuk-colour('black', $variant: 'tint-95');
+}
+
+.app-section-highlight--primary-blue {
+  background-color: govuk-colour('blue');
+}
+
+.app-section-highlight--dark-mode-primary-blue {
+  background-color: #37a3ff;
+}
+
+.app-section-highlight--shade-blue {
+  background-color: govuk-colour('blue', $variant: 'shade-25');
+}
+
+.app-section-highlight--accent-blue {
+  color: govuk-colour('blue', $variant: 'shade-25');
+  background-color: #11e0f1;
 }
 
 // Modifier for instances where we want to show one of our logos 'in situ' against
@@ -43,6 +61,34 @@
   img {
     width: 366px;
     max-width: 100%;
+  }
+}
+
+.app-section-highlight--colour {
+  display: flex;
+  margin: 0;
+  padding: govuk-spacing(4);
+  border-radius: 0;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-section-highlight--remember {
+  padding: 0 govuk-spacing(4);
+  padding-bottom: 0;
+
+  img {
+    width: auto;
+    height: 185px;
+  }
+}
+
+.app-section-highlight--remember .app-grid__cell {
+  justify-self: center;
+
+  @include govuk-media-query($from: desktop) {
+    justify-self: end;
   }
 }
 
