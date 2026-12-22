@@ -20,7 +20,7 @@ The symbol is our shorthand identifier and should be used as the lead asset in p
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![The One Login symbol, using the ‘O’ and ‘L’ from the One Login name to create a stylised head-and-shoulders icon representing a person.](./logo-alone.svg)
+![The One Login symbol, using the ‘O’ and ‘L’ from the One Login name to create a stylised head-and-shoulders icon representing a person.](./logo-alone.svg){loading=eager}
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}

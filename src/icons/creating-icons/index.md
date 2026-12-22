@@ -14,7 +14,7 @@ title: Guide for creating icons
 - Find the simplest metaphor: ensure the icon can be read at a single glance, and strip away any unnecessary details that compromise its readability.
 - Acknowledge the constraints: Apple's SF Symbols are currently the most constrained library to align with the GOV.UK brand. Select your metaphors from SF Symbols first, and then find the android version to ensure baseline compatibility.
 
-![Open book and magnifying glass with text characters, representing research tasks.](./icon-research.svg)
+![Open book and magnifying glass with text characters, representing research tasks.](./icon-research.svg){loading=eager}
 
 ### 2. Apply construction principles
 

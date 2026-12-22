@@ -7,18 +7,18 @@ These images show examples of GOV.UK-branded charts and visualisations.
 
 {% grid { columns: { mobile: 1, tablet: 3 } } %}
 {% gridCell %}
-![A large bright magenta semi-circle showing "78%" in large white text](./78-percent-circle.svg)
+![A large bright magenta semi-circle showing "78%" in large white text](./78-percent-circle.svg){loading=eager}
 
-![A map of South East England divided into regions, coloured in different shades of blue and red.](./south-east-england-map.svg)
+![A map of South East England divided into regions, coloured in different shades of blue and red.](./south-east-england-map.svg){loading=eager}
 {% endgridCell %}
 {% gridCell {span: {desktop: 2, tablet: 1, mobile: 1} } %}
-![A vertical stack of three rounded cards, in blue, purple and teal, each with title placeholder text.](./section-chart.svg)
+![A vertical stack of three rounded cards, in blue, purple and teal, each with title placeholder text.](./section-chart.svg){loading=eager}
 {% endgridCell %}
 {% gridCell {span: {desktop: 2, tablet: 1, mobile: 1} } %}
-![Example of a line chart with differently coloured lines over a grid and a legend on top.](./line-chart.svg)
+![Example of a line chart with differently coloured lines over a grid and a legend on top.](./line-chart.svg){loading=eager}
 {% endgridCell %}
 {% gridCell %}
-![A pie chart divided into 2 segments: a large accent teal section labeled as 60% and a smaller white section labeled as 40%.](./pie-chart.svg)
+![A pie chart divided into 2 segments: a large accent teal section labeled as 60% and a smaller white section labeled as 40%.](./pie-chart.svg){loading=eager}
 ![Example of a bar chart with blue bars over grey lines.](./bar-chart.svg)
 {% endgridCell %}
 {% gridCell %}

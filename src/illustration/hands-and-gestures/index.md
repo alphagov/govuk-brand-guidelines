@@ -3,7 +3,7 @@ order: 5
 title: Hands and gestures
 ---
 
-![Two hands holding a phone with the GOV.UK app on the screen, another hand holding a British passport, and another pair of hands denoting "connection" in British Sign Language.](./hands-and-gestures.svg)
+![Two hands holding a phone with the GOV.UK app on the screen, another hand holding a British passport, and another pair of hands denoting "connection" in British Sign Language.](./hands-and-gestures.svg){loading=eager}
 
 Represent hands as simple circles by default. When an interaction requires specific clarity, such as depicting sign language, you may include simplified fingers, a thumb, and a subtle palm line to define the orientation of the hand. Restrict these details to scenarios where they are essential for the user to recognise the gesture.
 

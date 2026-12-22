@@ -16,17 +16,17 @@ An example of this is the GOV.UK app icon.
 {% grid { columns: 3 } %}
 {% gridCell {verticalAlign: 'end'} %} ### Word&shy;mark
 
-    ![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg)
+    ![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% gridCell {verticalAlign: 'end'} %} ### Crown
 
-    ![Crown shown as white on a Primary blue background.](./crown-on-blue.svg)
+    ![Crown shown as white on a Primary blue background.](./crown-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% gridCell {verticalAlign: 'end'} %} ### App icon
 
-    ![App icon with a Primary blue background, showing a stacked lock-up of the GOV.UK wordmark and crown. A rounded square outline shows positioning of logo elements.](./app-icon-on-blue.svg)
+    ![App icon with a Primary blue background, showing a stacked lock-up of the GOV.UK wordmark and crown. A rounded square outline shows positioning of logo elements.](./app-icon-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% endgrid %}

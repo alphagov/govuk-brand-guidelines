@@ -9,7 +9,7 @@ When laying out a scene, use these techniques to help communicate emotion, actio
 
 ### Building composition
 
-![Two women are shown inside speech bubbles with icons indicating conversation, and arrows pointing in a clockwise direction. Label 1 (Overlaps) marks a conversation icon overlapping with a speech-bubble. Label 2 (Negative space) marks the plain background area outside of the speech bubbles. Label 3 (Framing) marks a speech-bubble that frames one of the women.](./layout-composition.svg)
+![Two women are shown inside speech bubbles with icons indicating conversation, and arrows pointing in a clockwise direction. Label 1 (Overlaps) marks a conversation icon overlapping with a speech-bubble. Label 2 (Negative space) marks the plain background area outside of the speech bubbles. Label 3 (Framing) marks a speech-bubble that frames one of the women.](./layout-composition.svg){loading=eager}
 
 1. Overlaps: position objects on top of each other with slight overlaps to create a sense of depth and keep the image clear.
 

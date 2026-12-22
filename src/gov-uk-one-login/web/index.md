@@ -13,7 +13,7 @@ Indicative examples for illustrative purposes only.
 
 ## Service header example: Desktop
 
-![Desktop GOV.UK service header showing the GOV.UK crown and wordmark on the left, and the GOV.UK One Login wordmark with a ‘Sign out’ link on the right with a cursor hovering over it. Below the header, a service navigation includes ‘Service name’, ‘Navigation item 1’ and ‘Navigation item 2’, with ‘Navigation item 2’ selected.](./service-header-desktop.png)
+![Desktop GOV.UK service header showing the GOV.UK crown and wordmark on the left, and the GOV.UK One Login wordmark with a ‘Sign out’ link on the right with a cursor hovering over it. Below the header, a service navigation includes ‘Service name’, ‘Navigation item 1’ and ‘Navigation item 2’, with ‘Navigation item 2’ selected.](./service-header-desktop.png){loading=eager}
 
 ‘GOV.UK One Login’ is shown in its default state. ‘Sign out’ is shown in its hover state, with an underline.
 

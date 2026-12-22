@@ -16,17 +16,17 @@ An example of this is in profile icons.
 {% grid { columns: 3 } %}
 {% gridCell {verticalAlign: 'end'} %} ### Word&shy;mark
 
-    ![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg)
+    ![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% gridCell {verticalAlign: 'end'} %} ### Crown
 
-    ![The crown element of the GOV.UK logo, shown as white on a Primary blue background.](./crown-on-blue.svg)
+    ![The crown element of the GOV.UK logo, shown as white on a Primary blue background.](./crown-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% gridCell {verticalAlign: 'end'} %} ### Profile icons
 
-    ![Social profile icon with a Primary blue background, showing a stacked lock-up of the GOV.UK wordmark and crown. A circle outline shows positioning of logo elements.](./profile-icon-on-blue.svg)
+    ![Social profile icon with a Primary blue background, showing a stacked lock-up of the GOV.UK wordmark and crown. A circle outline shows positioning of logo elements.](./profile-icon-on-blue.svg){loading=eager}
 
 {% endgridCell %}
 {% endgrid %}

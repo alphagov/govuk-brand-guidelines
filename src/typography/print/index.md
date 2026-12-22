@@ -16,7 +16,7 @@ The recommended minimum sizes for typography in common document formats are:
 
 <div>
 
-![Diagram of A4-sized letterhead. Labels show the minimum sizes for the logo.](./print-guide-1.svg)
+![Diagram of A4-sized letterhead. Labels show the minimum sizes for the logo.](./print-guide-1.svg){loading=eager}
 
 </div>
 <div>

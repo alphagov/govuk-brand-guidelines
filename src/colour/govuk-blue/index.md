@@ -22,7 +22,7 @@ Accent teal also sits alongside to add impact and help the brand feel more moder
 </div>
 <div>
 
-![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg)
+![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark-on-blue.svg){loading=eager}
 
 </div>
 {% endgrid %}

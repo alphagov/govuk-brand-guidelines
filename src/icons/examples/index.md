@@ -14,7 +14,7 @@ Below are indicative examples for illustrative purposes only
 ### Web
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![The image is calling out different types of icons on the GOV.UK home page. A right arrow icon inside a blue circle background and a pink briefcase icon next to “Find a job” and a purple document icon.](./mock-website-example.png)
+![The image is calling out different types of icons on the GOV.UK home page. A right arrow icon inside a blue circle background and a pink briefcase icon next to “Find a job” and a purple document icon.](./mock-website-example.png){loading=eager}
 {% endgridCell %}
 
 ### App

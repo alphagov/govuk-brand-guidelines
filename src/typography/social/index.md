@@ -12,7 +12,7 @@ Using it within our social channels can provide significant advantages, particul
 
 While there may be cases where it is not possible, we should always try to use GDS Transport where possible.
 
-![Sample of GDS Transport font.](./gds-transport.svg)
+![Sample of GDS Transport font.](./gds-transport.svg){loading=eager}
 
 ## Building visual hierarchy
 

@@ -12,12 +12,12 @@ We use a series of internal libraries to help improve speed and consistency acro
 {% grid { columns: { tablet: 2 } } %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![](./figma-brand-libraries.svg)
+![](./figma-brand-libraries.svg){loading=eager}
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
 
-![](./figma-component-libraries.svg)
+![](./figma-component-libraries.svg){loading=eager}
 {% endgridCell %}
 
 {% endgrid %}

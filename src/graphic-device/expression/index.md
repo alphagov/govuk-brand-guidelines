@@ -19,14 +19,14 @@ Indicative examples for illustrative purposes only.
 
 ### Guides
 
-![Text "How to register to vote", above is smaller text for the topic "Step by step guide", all within a dark blue circle on a yellow background.](./expression-guides.png)
+![Text "How to register to vote", above is smaller text for the topic "Step by step guide", all within a dark blue circle on a yellow background.](./expression-guides.png){loading=eager}
 
 </div>
 <div>
 
 ### Highlights
 
-![Text of "Get support with the cost of living" with "support" in a lozenge-shaped highlight.](./expression-highlights.png)
+![Text of "Get support with the cost of living" with "support" in a lozenge-shaped highlight.](./expression-highlights.png){loading=eager}
 
 </div>
 <div>

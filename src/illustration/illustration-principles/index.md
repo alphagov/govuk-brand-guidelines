@@ -18,7 +18,7 @@ Use flat colour, focussing on circles derived from the dot and other geometric s
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Abstract shapes, including circles, stars, and rectangles, with a right-pointing arrow showing their transformation into completed documents and webpages.](./principles-flat-colour-geometric-shapes.svg)
+![Abstract shapes, including circles, stars, and rectangles, with a right-pointing arrow showing their transformation into completed documents and webpages.](./principles-flat-colour-geometric-shapes.svg){loading=eager}
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}
@@ -30,7 +30,7 @@ Limit the level of detail so that the imagery works at small and large scale. We
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![A wallet with bank cards, alongside editable pound-sign graphics and a delete icon, representing that maybe you won't need the pound sign as well as the bank cards.](./principles-low-detail.svg)
+![A wallet with bank cards, alongside editable pound-sign graphics and a delete icon, representing that maybe you won't need the pound sign as well as the bank cards.](./principles-low-detail.svg){loading=eager}
 {% endgridCell%}
 
 {% gridCell { classes: 'app-border app-border--top' } %}

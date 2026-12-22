@@ -12,7 +12,7 @@ Indicative examples for illustrative purposes only.
 
 ## Social - Instagram
 
-![Series of images showing Instagram screenshots from the GOV.UK account, starting at the homepage to a story about 'Here's how I got my driving licence'.](./social-insta.png)
+![Series of images showing Instagram screenshots from the GOV.UK account, starting at the homepage to a story about 'Here's how I got my driving licence'.](./social-insta.png){loading=eager}
 
 {% grid { columns: { mobile: 1, desktop: 3 } } %}
 {% gridCell %}
