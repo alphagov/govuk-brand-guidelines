@@ -10,7 +10,7 @@ At the same time, icons are vital accessibility tools. Low-literacy users rely h
 ## Our Policy: Avoid. Reuse. Research. Make
 
 {% gridCell { classes: 'app-grid__cell--image-full-width govuk-!-margin-bottom-6' } %}
-![Sequence of icons representing assess, reuse, research and create, showing the recommended process for developing new icons within the GOV.UK design system.](./icon-process.svg)
+![Sequence of icons representing assess, reuse, research and create, showing the recommended process for developing new icons within the GOV.UK design system.](./icon-process.svg){loading=eager}
 {% endgridCell %}
 
 **Avoid:** Is this icon actually necessary? If a clear text label can do the job alone, and there is no contextual reason that will require it to have an icon, skip it.

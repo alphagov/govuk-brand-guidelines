@@ -13,7 +13,7 @@ The exception to this rule is the GOV.UK website. [See the Web logo page for det
 
 {% sectionHighlight { classes: 'app-section-highlight--logo' } %}
 
-![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark.svg)
+![Wordmark for GOV.UK in white. The dot between 'GOV' and 'UK' is Accent teal and vertically-centred. Shown on a Primary blue background.](./wordmark.svg){loading=eager}
 
 {% endsectionHighlight %}
 

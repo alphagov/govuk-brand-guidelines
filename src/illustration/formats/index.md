@@ -3,7 +3,7 @@ order: 10
 title: File formats and exporting
 ---
 
-![A laptop with four figurative icons floating above it, each showing a different file extension for SVG, EPS, Al and PNG, which are different file formats for storing computer graphics.](./file-formats.svg)
+![A laptop with four figurative icons floating above it, each showing a different file extension for SVG, EPS, Al and PNG, which are different file formats for storing computer graphics.](./file-formats.svg){loading=eager}
 
 Create vector illustration assets with source files saved in their own native or open formats.
 

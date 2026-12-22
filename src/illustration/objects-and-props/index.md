@@ -20,7 +20,7 @@ Break down objects into geometric components and/or simple shapes.
 </div>
 <div>
 
-![A real life image of a pair of hands holding a phone, next to it an illustration of the same image.](./objects-real-life.png)
+![A real life image of a pair of hands holding a phone, next to it an illustration of the same image.](./objects-real-life.png){loading=eager}
 
 </div>
 

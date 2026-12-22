@@ -12,7 +12,7 @@ Indicative examples for illustrative purposes only.
 
 ## Web homepage
 
-![Screenshot of the GOV.UK homepage on desktop.](/colour/web/example.png)
+![Screenshot of the GOV.UK homepage on desktop.](/colour/web/example.png){loading=eager}
 
 ## Web headers
 

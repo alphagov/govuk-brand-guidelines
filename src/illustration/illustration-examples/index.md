@@ -9,7 +9,7 @@ These examples show how GOV.UK illustrations remain consistent and coherent acro
 
 ### Web
 
-![A screenshot of a GOV.UK browser window displaying community sections titled "Take part in research" and "Attend our events" with accompanying illustrations.](web-illustration-example.png)
+![A screenshot of a GOV.UK browser window displaying community sections titled "Take part in research" and "Attend our events" with accompanying illustrations.](web-illustration-example.png){loading=eager}
 
 ### App
 

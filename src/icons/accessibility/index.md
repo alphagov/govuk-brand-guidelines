@@ -4,7 +4,7 @@ title: Accessibility
 ---
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Collection of accessibility symbols including colour contrast, text readability, hearing support and an icon design grid, illustrating key considerations for creating inclusive and usable icons.](./icon-accessibility-hero.svg)
+![Collection of accessibility symbols including colour contrast, text readability, hearing support and an icon design grid, illustrating key considerations for creating inclusive and usable icons.](./icon-accessibility-hero.svg){loading=eager}
 {% endgridCell %}
 
 ## Designing for everyone

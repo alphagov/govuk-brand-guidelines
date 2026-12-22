@@ -19,7 +19,7 @@ export function setupMarkdownCompilation(eleventyConfig) {
     .use(markdownItAttrs, {
       leftDelimiter: '{',
       rightDelimiter: '}',
-      allowedAttributes: ['id', 'class', /^data.*$/]
+      allowedAttributes: ['id', 'class', /^data.*$/, 'loading']
     })
 
   /**

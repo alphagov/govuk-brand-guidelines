@@ -18,7 +18,7 @@ When using colour for web, app or social we recommend using the GOV.UK Palettes 
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-    ![The One Login symbol, using the ‘O’ and ‘L’ from the One Login name to create a stylised head-and-shoulders icon representing a person. The O is in white and the L in accent blue against primary blue background.](./default.svg)
+    ![The One Login symbol, using the ‘O’ and ‘L’ from the One Login name to create a stylised head-and-shoulders icon representing a person. The O is in white and the L in accent blue against primary blue background.](./default.svg){loading=eager}
 {% endgridCell %}
 
 {% endgrid %}

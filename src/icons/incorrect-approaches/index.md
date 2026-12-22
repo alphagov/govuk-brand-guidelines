@@ -16,7 +16,7 @@ Avoid using outline-style icons for static list items or informational labels. G
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Mobile interface with outlined icons highlighted as an incorrect pattern, illustrating that outline icons should be reserved for interactive states rather than static lists.](./incorrect-list-icons.svg)
+![Mobile interface with outlined icons highlighted as an incorrect pattern, illustrating that outline icons should be reserved for interactive states rather than static lists.](./incorrect-list-icons.svg){loading=eager}
 {% endgridCell %}
 
 {% gridCell { classes: "app-border app-border--top" } %}
@@ -27,7 +27,7 @@ Filled icons carry too much visual weight, making inactive navigation items look
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Mobile navigation with filled icons used for unselected menu items, marked as incorrect to show how excessive visual weight can make inactive options appear selected or active.](./incorrect-navigation-icons.svg)
+![Mobile navigation with filled icons used for unselected menu items, marked as incorrect to show how excessive visual weight can make inactive options appear selected or active.](./incorrect-navigation-icons.svg){loading=eager}
 {% endgridCell %}
 
 {% gridCell { classes: "app-border app-border--top" } %}

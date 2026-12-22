@@ -14,7 +14,7 @@ Don’t use gradients.
 </div>
 <div>
 
-![A suitcase and a briefcase in a gradient colour with a red cross on the top right.](./incorrect-gradients.svg)
+![A suitcase and a briefcase in a gradient colour with a red cross on the top right.](./incorrect-gradients.svg){loading=eager}
 
 </div>
 
@@ -25,7 +25,7 @@ Don’t use patterns.
 </div>
 <div>
 
-![A boy holding a box that has a pattern on it with a red cross on the top right.](./incorrect-patterns.svg)
+![A boy holding a box that has a pattern on it with a red cross on the top right.](./incorrect-patterns.svg){loading=eager}
 
 </div>
 

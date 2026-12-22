@@ -13,7 +13,7 @@ Graphical elements like the plot area, gridlines, marks and tick marks play an i
 
 {% grid { classes: "app-border" } %}
 {% gridCell %}
-![Example chart highlighting elements of a chart: Title, subtitle, mark, annotation, tick mark, source, gridline, plot area, axis and axis value (tick) label.](./elements-of-a-chart.svg)
+![Example chart highlighting elements of a chart: Title, subtitle, mark, annotation, tick mark, source, gridline, plot area, axis and axis value (tick) label.](./elements-of-a-chart.svg){loading=eager}
 {% endgridCell %}
 {% endgrid %}
 

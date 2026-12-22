@@ -22,7 +22,7 @@ Use the pen tool in Illustrator or another vector and remove as many anchor poin
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Icon artwork showing an excessive number of anchor points and control handles, demonstrating the importance of simplifying vector paths while preserving the intended shape.](./icons-draw-pen.svg)
+![Icon artwork showing an excessive number of anchor points and control handles, demonstrating the importance of simplifying vector paths while preserving the intended shape.](./icons-draw-pen.svg){loading=eager}
 {% endgridCell %}
 
 {% gridCell { classes: "app-border app-border--top" } %}

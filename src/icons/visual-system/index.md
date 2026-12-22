@@ -18,7 +18,7 @@ Start with a circle and switch to other basic shapes to maintain legibility. Ref
 {% endgridCell %}
 
 {% gridCell { classes: 'app-grid__cell--image-full-width' } %}
-![Diagram showing icons constructed using circular geometry, with an open book built from overlapping circles and a house containing a perfect circle.](./dot-reference.svg)
+![Diagram showing icons constructed using circular geometry, with an open book built from overlapping circles and a house containing a perfect circle.](./dot-reference.svg){loading=eager}
 {% endgridCell %}
 
 {% gridCell { classes: "app-border app-border--top" } %}

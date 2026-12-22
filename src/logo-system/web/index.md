@@ -10,7 +10,7 @@ To aid recognition and trust we retain the locked-up version of the crown and wo
 
 {% sectionHighlight { classes: 'app-section-highlight--logo' } %}
 
-![](./web-logo-primary.svg)
+![](./web-logo-primary.svg){loading=eager}
 
 {% endsectionHighlight %}
 

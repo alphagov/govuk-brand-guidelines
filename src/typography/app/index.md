@@ -12,7 +12,7 @@ Using it within our apps can provide significant advantages, particularly in str
 
 While there may be cases where it is not possible, we should always try to use GDS Transport where possible.
 
-![Sample of GDS Transport font.](./../social/gds-transport.svg)
+![Sample of GDS Transport font.](./../social/gds-transport.svg){loading=eager}
 
 ## OS native fonts
 
