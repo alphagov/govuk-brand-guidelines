@@ -55,7 +55,7 @@
     "outdent": "^0.8.0",
     "postcss": "^8.5.34",
     "prettier": "^3.10.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.7",
     "rollup": "^4.61.1",
     "sass": "^1.108.2",
     "stylelint": "^17.16.0",
